@@ -1,0 +1,4 @@
+method,accuracy,precision,recall,average_precision,false_alarms
+Logistic regression,0.9991,0.8485,0.5895,0.6999,10
+Gradient boosting,0.997,0.3405,0.8316,0.7206,153
+Random forest,0.9995,0.9722,0.7368,0.8013,2

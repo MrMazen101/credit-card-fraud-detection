@@ -1,0 +1,7 @@
+method,accuracy,precision,recall,average_precision,false_alarms
+No balancing,0.9991,0.8485,0.5895,0.6999,10
+Class weights,0.9747,0.0551,0.8737,0.6774,1422
+Random oversampling,0.9746,0.0549,0.8737,0.6804,1430
+SMOTE,0.973,0.0518,0.8737,0.6824,1518
+Random undersampling,0.9547,0.0318,0.8842,0.5338,2557
+NearMiss,0.6094,0.0039,0.9158,0.1382,22158
