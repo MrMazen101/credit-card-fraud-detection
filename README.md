@@ -4,7 +4,7 @@
 
 Finds fraudulent card payments in 284,807 real transactions, where only about 1 in 600 is fraud.
 
-![Dashboard](docs/dashboard.png)
+![Moving the alarm threshold changes the fraud caught and the false alarms](docs/demo.gif)
 
 ## Results
 
